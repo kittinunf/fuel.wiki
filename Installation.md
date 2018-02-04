@@ -45,3 +45,6 @@ dependencies {
     compile 'com.github.kittinunf.fuel:fuel-moshi:<latest-version>' //for Moshi support
 }
 ```
+### Sample
+
+* There are two samples, one is in Kotlin and another one in Java.
