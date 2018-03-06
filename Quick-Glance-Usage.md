@@ -78,3 +78,17 @@ try {
 }
 
 ```
+
+
+### Headers
+* Kotlin
+```kotlin
+val jsonPayload = """
+{"username": "johndoe1"}
+"""
+val httpPost = "/users/"
+  .httpPost()
+  .body(jsonPayload, Charsets.UTF_8)
+  .header("Content-Type" to "application/json")
+//... continue working with the request
+```
